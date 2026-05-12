@@ -8,5 +8,5 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
       
-      - name: Print Hello Message
-        run: echo "Hello from Github Actions!!"
+      - name: Building Docker Image
+        run: docker build -t my-ngnix:v1 .
